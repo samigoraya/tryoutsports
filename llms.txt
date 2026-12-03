@@ -28,7 +28,7 @@ so the same settings produce different names each time.
 - [Winter Sports](https://teamname.tryout-sports.com/winter-sports): 20 sports
 - [Target & Precision Sports](https://teamname.tryout-sports.com/target-precision-sports): 10 sports
 - [Motorsports](https://teamname.tryout-sports.com/motorsports): 15 sports
-- [Equestrian Sports](https://teamname.tryout-sports.com/equestrian-sports): 10 sports
+- [Equestrian](https://teamname.tryout-sports.com/equestrian-sports): 10 sports
 - [Gymnastics & Acrobatics](https://teamname.tryout-sports.com/gymnastics-acrobatics): 9 sports
 - [Cycling Sports](https://teamname.tryout-sports.com/cycling-sports): 8 sports
 - [Strength Sports](https://teamname.tryout-sports.com/strength-sports): 8 sports
